@@ -5,7 +5,7 @@ A [Claude Code](https://claude.com/claude-code) skill that walks an existing Cla
 The skill covers the full first-time flow:
 
 1. Sign up for a Connect AI account
-2. Register the Connect AI MCP server with Claude Code and authenticate it (browser OAuth by default, with a Personal Access Token fallback for headless/sandboxed surfaces)
+2. Register the Connect AI MCP server with Claude Code and authenticate it (Personal Access Token by default — the PAT never enters the AI session, it's run via a command in your own terminal; browser OAuth available as an alternative)
 3. Connect a data source
 4. Verify with a first query
 5. Start querying business data in natural language
